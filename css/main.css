@@ -1,0 +1,7 @@
+/* Bütün CSS dosyaları burada toplanır. HTML sadece bu dosyayı çağırır. */
+@import url("base/degiskenler.css");
+@import url("base/genel.css");
+@import url("components/butonlar.css");
+@import url("sections/header.css");
+@import url("sections/hero.css");
+@import url("sections/anasayfa.css");
